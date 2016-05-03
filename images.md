@@ -5,6 +5,10 @@ Also the easiest way to have perfect images is to take them all with the same st
 <br><br>
 Another program that I have found, easily resizes or keeps original size and optimizes the image/images in a batch is called FreeSizer. It is also portable if needed. <a href="http://www.freesizer.com/">Download</a>
 
+## Page Banners
+
+Each page banner follows the same format and size. At the top of each page.
+
 ## Slideshows
 
 Each slideshow is based off of a simple concept. Each page body triggers the function calling the slideshow to start. Each slideshow file is located in the /js folder. <br><br>
