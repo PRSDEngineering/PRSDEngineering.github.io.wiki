@@ -12,4 +12,4 @@ All pages follow grid.css or grid_new.css and style.css(also imports different c
 
 
 ## Forms
-Each form on the website is actually a skinned google form allowing it to be easily managed and received into spreadsheet format. If more information is needed for how to do this, <a href="mailto:evanrgallis@gmail.com">contact me</a> For access to these forms/results, contact Mr. Clark as they are shared with him as an Admin.
+Each form on the website is actually a skinned google form allowing it to be easily managed and received into spreadsheet format. If more information is needed for how to do this, <a href="mailto:evanrgallis@gmail.com">contact me. </a> For access to these forms/results, contact Mr. Clark as they are shared with him as an Admin.
