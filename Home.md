@@ -9,3 +9,5 @@
 ### <a href="./video">Videos</a>
  
 ###  [News/Calendar](./News-Calendar)
+
+### [Google Addons](./Google-Addons)
