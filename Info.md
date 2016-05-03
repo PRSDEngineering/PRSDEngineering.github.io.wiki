@@ -22,3 +22,9 @@ There is a link on the Home Page. This takes you to a page where you select the 
 ## TSA
 
 To update the TSA Page, you can remove all of the previous years awards and update with the new winners as they come in. The images and videos are editable by replacing the url after optimizing them. 
+
+#Files
+Each folder has the name of the type of file that should be put in it. ./tsa_1_files holds css & misc scripts. ./error holds an error page (also is 404.shtml).
+
+## Maintenance/Site Breaks
+If this occurs, just switch the name of the home page (index.html) to home.html; then just change index_m.html to index.html. To change back just reverse these changes.
