@@ -15,7 +15,6 @@ Only 2 Pages use this loader.
 
 The code that allows for this to work is commented on in the html document. <br><br>
 For reference, it uses a script to detect if the page is finished loading.<br>
-<br><br>
 
 The HTML required to make this work is placed at the very top of the body.<br><br>
 `<div id="loader-wrapper">
