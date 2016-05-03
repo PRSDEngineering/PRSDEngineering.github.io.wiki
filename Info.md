@@ -13,3 +13,10 @@ All pages follow grid.css or grid_new.css and style.css(also imports different c
 
 ## Forms
 Each form on the website is actually a skinned google form allowing it to be easily managed and received into spreadsheet format. If more information is needed for how to do this, <a href="mailto:evanrgallis@gmail.com">contact me. </a> For access to these forms/results, contact Mr. Clark as they are shared with him as an Admin.
+
+## Battlebots
+There is a link on the Home Page. This takes you to a page where you select the year you would like to view, with Winners displayed.
+
+## TSA
+
+To update the TSA Page, you can remove all of the previous years awards and update with the new winners as they come in. The images and videos are editable by replacing the url after optimizing them. 
