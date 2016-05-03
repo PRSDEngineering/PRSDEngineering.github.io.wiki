@@ -27,6 +27,6 @@ The HTML required to make this work is placed at the very top of the body.<br><b
 
 </div>
 
-` <br><br>
+ <br><br>
 Also make sure that the loader and main page is separated into their individual divs. <br><br>
 `<div id="loader"> Loader Code </div> <div id=content"> Code for Whole Page </div>`
