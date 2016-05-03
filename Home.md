@@ -1,1 +1,7 @@
-Welcome to the egallis31.github.io wiki!
+## Pine-Richland Technology Education Website Wiki
+
+### General Info
+
+### Image Optimization
+
+### Videos
