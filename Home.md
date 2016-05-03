@@ -1,7 +1,7 @@
 ## Pine-Richland Technology Education Website Wiki
 
-### General Info
+### [General Info](https://github.com/egallis31/egallis31.github.io/wiki/Info)
 
-### Image Optimization
+### <a href="./images">Image Optimization</a>
 
-### Videos
+### <a href="./video">Videos</a>
